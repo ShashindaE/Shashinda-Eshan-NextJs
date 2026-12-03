@@ -10,6 +10,7 @@ export default function ProductDetailClient({ product }) {
   const [quantity, setQuantity] = useState(1)
   const [added, setAdded] = useState(false)
   const [activeImage, setActiveImage] = useState(0)
+  const [notification, setNotification] = useState(null)
 
   const variants = product.attributes || [] // Simplification for WooCommerce attributes
   const gallery = product.images || []
